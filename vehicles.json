@@ -1,0 +1,42 @@
+[
+  {
+    "nome": "Alfa Romeo Stelvio",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Alfa_Romeo_Stelvio_2017.jpg"
+  },
+  {
+    "nome": "Alfa Romeo Giulietta",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/Alfa_Romeo_Giulietta_2010.jpg"
+  },
+  {
+    "nome": "BMW X5",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/4/42/2019_BMW_X5.jpg"
+  },
+  {
+    "nome": "Fiat Panda",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/d/d4/2012_Fiat_Panda_III_1.2_Front.jpg"
+  },
+  {
+    "nome": "Ducati Moto",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ducati_Panigale_V4S_2018.jpg"
+  },
+  {
+    "nome": "Toyota Corolla",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Toyota_Corolla_2023.jpg"
+  },
+  {
+    "nome": "Volkswagen Golf",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/9/94/Volkswagen_Golf_VII_1.4_TSI_BlueMotion_Technology_%E2%80%93_Frontansicht%2C_8._Juni_2013%2C_W%C3%BClfrath.jpg"
+  },
+  {
+    "nome": "Peugeot 3008",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2017_Peugeot_3008_GT_Line_HDi_1.6_Front.jpg"
+  },
+  {
+    "nome": "Renault Clio",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Renault_Clio_V_2020.jpg"
+  },
+  {
+    "nome": "Jeep Renegade",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/2019_Jeep_Renegade_Limited_MJII_1.3_Front.jpg"
+  }
+]
